@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alef-Bet + Shoresh Wheel</title>
+<meta name="claude:search" content="A Hebrew learning game for children built around a big colourful 3D wheel. Spin or drag the letter ring and the vowel star to hear syllables, then switch to a verb wheel of pronouns and tenses. Seven games: build the sound, say it fast, letter, word and picture balloons, build the shoresh (root), and make the verb. Bright candy lilac look with score, stars.">
+<meta name="description" content="Spin the wheel to learn Hebrew letters, vowels and verbs.">
+</head>
+<body>
+<div id="stage">
+  <div id="wheelBox" role="group"><div id="aWrap" class="wwrap"></div><div id="sWrap" class="wwrap off"></div></div>
+  <div id="under"></div>
+  <main id="panel"></main>
+  <button id="scrim" aria-label="Close the level menu" tabindex="-1"></button>
+  <button id="picker" aria-haspopup="menu" aria-expanded="false" aria-controls="menu"></button>
+  <div id="menu" role="menu" aria-label="Levels"></div>
+  <div id="topR">
+    <div id="points"></div>
+    <div id="modeT" role="group" aria-label="Choose the wheel"><button data-mode="alef" aria-pressed="true">Alef-Bet Wheel</button><button data-mode="shoresh" aria-pressed="false">Shoresh Wheel</button></div>
+  </div>
+  <div id="hover" role="tooltip" hidden></div>
+  <div id="voiceHint" role="status"></div>
+</div>
+<div id="rotate" aria-hidden="true">Turn your phone sideways for a bigger wheel</div>
+<div id="live" class="sr-only" role="status"></div>
+<noscript>This game needs JavaScript.</noscript>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
