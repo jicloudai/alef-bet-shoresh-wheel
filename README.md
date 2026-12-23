@@ -25,6 +25,10 @@ npm run e2e
 
 `npm test` runs the unit tests. `npm run e2e` builds and plays every level in Chromium; the first time, install it with `npx playwright install chromium`.
 
+## Deploy
+
+Every push to `main` runs the unit tests, builds, and publishes `dist/` to GitHub Pages (`.github/workflows/pages.yml`). In the repository's Settings → Pages, the source must be **GitHub Actions**.
+
 ## Where things are
 
 | Folder | What it holds |
